@@ -1,0 +1,1 @@
+{ "name": "progreso", "version": "0.1.0", "description": "Encima del chat, mientras Claude trabaja: tiempo, herramientas usadas y una línea por cada ayudante (subagente) con su modelo, tokens y estado.", "types": "./types/index.d.ts" }

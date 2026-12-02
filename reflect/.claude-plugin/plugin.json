@@ -1,0 +1,1 @@
+{ "name": "reflect", "version": "0.1.0", "description": "Cuando corriges a Claude, ofrece guardar la corrección como regla fija en el CLAUDE.md de la carpeta.", "types": "./types/index.d.ts" }

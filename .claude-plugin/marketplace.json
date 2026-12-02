@@ -1,0 +1,11 @@
+{
+  "name": "jarvis-mods",
+  "owner": { "name": "mrdanosete-gif" },
+  "plugins": [
+    { "name": "tema-jarvis", "source": "./tema-jarvis", "description": "Tema oscuro estilo JARVIS con fondo holográfico animado (reactor arco, partículas, escáner)." },
+    { "name": "progreso", "source": "./progreso", "description": "Panel de progreso con cangrejos pixel art animados, reloj que corre solo y un cometa de luz; un cangrejo por ayudante." },
+    { "name": "reflect", "source": "./reflect", "description": "Cuando corriges a Claude, ofrece guardar la corrección como regla fija en CLAUDE.md." },
+    { "name": "lo-importante", "source": "./lo-importante", "description": "Tras una respuesta larga, saca en una línea lo que no debes pasar por alto." },
+    { "name": "aviso-cache", "source": "./aviso-cache", "description": "Avisa cuando la caché de la conversación va a caducar y cuánto releerá el próximo mensaje." }
+  ]
+}

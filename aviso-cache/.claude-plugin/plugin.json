@@ -1,0 +1,1 @@
+{ "name": "aviso-cache", "version": "0.1.0", "description": "Avisa encima del chat cuando la memoria rápida (caché) de la conversación está a punto de caducar o ha caducado, y cuántos tokens releerá el próximo mensaje.", "types": "./types/index.d.ts" }

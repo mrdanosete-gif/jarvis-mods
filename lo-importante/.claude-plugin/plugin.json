@@ -1,0 +1,1 @@
+{ "name": "lo-importante", "version": "0.1.0", "description": "Tras una respuesta larga, Haiku saca en una línea lo que no debes pasar por alto (pasos que le tocan, fechas, costes, riesgos).", "types": "./types/index.d.ts" }
